@@ -18,7 +18,7 @@ Java (OOP, Swing) · Oracle SQL and PL/SQL · Flutter and Dart · PHP · HTML an
 
 ## Training
 
-Software testing trainee at the Digital Egypt Pioneers Initiative (DEPI), November 2025 to June 2026: writing test cases from requirements, running functional and regression cycles, logging defects in Jira, and API and database testing.
+Software testing trainee at the Digital Egypt Pioneers Initiative (DEPI), November 2025 to July 2026: writing test cases from requirements, running functional and regression cycles, logging defects in Jira, and API and database testing.
 
 ## Contact
 
