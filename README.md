@@ -1,6 +1,6 @@
 # Mohamed Mostafa Ahmed
 
-IT student at October Technological University, Cairo. Software testing and QA, with Java and databases alongside it.
+IT student at October Technological University, Software testing and QA, with Java and databases alongside it.
 
 **Portfolio:** [QA and testing](https://mohamedmostafa-22.github.io/portfolio/) · [Software development](https://mohamedmostafa-22.github.io/portfolio-software/)
 
